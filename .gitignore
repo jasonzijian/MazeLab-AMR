@@ -1,0 +1,4 @@
+LocalBuild/
+__pycache__/
+*.o
+*.pyc
